@@ -31,18 +31,15 @@ It showcases core service features, customer engagement call-to-actions, and an 
 
 ## Project Structure
 /
-├── index.html
-├── moving-van.jpg
-├── couple.jpg
-├── dog.jpg
-├── family.jpg
-├── briefcase.svg
-├── bus-front.svg
-├── chat-square-heart.svg
-├── box-seam.svg
-
----
-
+- ├── index.html
+- ├── moving-van.jpg
+- ├── couple.jpg
+- ├── dog.jpg
+- ├── family.jpg
+- ├── briefcase.svg
+- ├── bus-front.svg
+- ├── chat-square-heart.svg
+- ├── box-seam.svg
 
 ---
 
