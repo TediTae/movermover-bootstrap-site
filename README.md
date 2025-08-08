@@ -1,7 +1,5 @@
 # MoverMover - Responsive Moving Services Website
 
-![Website Preview](moving-van.jpg)
-
 ## Overview
 
 **MoverMover** is a modern, responsive website built with **Bootstrap 5** designed for a moving services startup.  
